@@ -846,7 +846,7 @@ We have put together our findings in our poster.
 ### ESP32-C6-DevKitC-1
 - The board we received from the **Senior Design Lab**.
 -  **Datasheet**: [ESP32-C6-DevKitC-1 User Guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html#header-block)
-![image](https://github.gatech.edu/ayongaci3/Senior-Design-ABS-for-Regenerative-Breaks/assets/73520/c1e41d62-fb02-471d-a634-7fd6b5838fe4)
+![image](https://github.com/Nazanin-Rajab/Senior-Design-ABS-for-Regenerative-Breaks/Photos/Figure5)
 
 
 ### Accelerometer Module
