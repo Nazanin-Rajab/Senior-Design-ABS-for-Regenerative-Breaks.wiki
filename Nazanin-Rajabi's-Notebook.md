@@ -835,7 +835,7 @@ After initial success, we performed a 2D parameter sweep over ramp-up duration a
 ### Poster and Video
 We have put together our findings in our poster.
 
-![image](https://github.gatech.edu/ayongaci3/Senior-Design-ABS-for-Regenerative-Breaks/assets/64290/7aaa57fb-e07f-4673-b9e4-e8b3f2623fa8)
+![image](https://github.gatech.edu/nrajabi3/Senior-Design-ABS-for-Regenerative-Breaks/assets/64290/7aaa57fb-e07f-4673-b9e4-e8b3f2623fa8)
 
 ---
 
